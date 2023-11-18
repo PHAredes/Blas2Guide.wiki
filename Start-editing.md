@@ -15,7 +15,7 @@ Every file inside [/docs](https://github.com/PHAredes/Blas2-Speedrun-Guide/tree/
 
 The /docs folder is considered the root folder for indexing purposes. The /public folder can be referenced as it is the root folder for importing purposes.
 
-```java
+```python
 /docs/arsenal/ruego/index.md # can be referenced as /arsenal/ruego/index.md or just /arsenal/ruego/
 /docs/arsenal/veredicto/veredicto.png # can be referenced as /arsenal/veredicto/veredicto.png
 ```
