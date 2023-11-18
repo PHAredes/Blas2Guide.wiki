@@ -1,5 +1,4 @@
 Welcome to the _Blasphemous 2 Guide_ wiki!
 
-Initial work on templates and structure
-
-Now there is a readme, license and bureaucracy
+- [Vitepress doc](https://vitepress.dev/)
+- [Adobe Express](https://www.adobe.com/express/feature/video/convert/mp4-to-gif) mp4 to video converter
