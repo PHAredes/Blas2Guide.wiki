@@ -3,6 +3,11 @@
 You can find them [here](https://vitepress.dev/guide/getting-started#prerequisites).
 Note you will also need to have [Git](https://git-scm.com/) installed to clone the repo.
 
+**TL;DR**:
+- [Node.js](https://nodejs.org/en) 18 or higher;
+- Terminal emulator;
+- [VSCode](https://code.visualstudio.com/) is recommended, with [Vue.js](https://marketplace.visualstudio.com/items?itemName=Vue.volar) extension..
+
 ## Installing and running
 
 Fork the project (if you are going to add content to the guide fork the branch 'content') and clone your on fork to your desktop
