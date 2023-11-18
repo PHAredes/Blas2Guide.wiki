@@ -1,4 +1,4 @@
-Welcome to the Blas2-Speedrun-Guide wiki!
+Welcome to the _Blasphemous 2 Guide_ wiki!
 
 Initial work on templates and structure
 
