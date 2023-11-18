@@ -27,5 +27,5 @@ It is better explained [here](https://vitepress.dev/guide/routing)
 - If you are adding content to the guide, choose "content" branch;
 - If you are purposing changes to guide behavior or site structure, choose "dev" branch;
 
-Don't open a PR to "main" branch, it will be refused with no further explanations
+Don't open a PR to "main" branch, it will be refused
 
