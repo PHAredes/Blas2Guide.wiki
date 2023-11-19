@@ -11,7 +11,7 @@ Please only embed videos hosted on platforms accepted by [Speedrun.com](https://
 
 Two setups are valid:
 
-### Recorded tricks
+### DIY
 
 You should also record the trick yourself, as this is the preferred method.
 
