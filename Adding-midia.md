@@ -20,7 +20,7 @@ You should also record the trick yourself, as this is the preferred method.
 3. Upload the video to your YouTube account and embed it into the file.
 4. Provide a downloadable version in your pull request commentary. Use a Google Drive or similar link without any restrictions.
 
-By choosing this method, you agree to share your video under the Creative Commons Attribution 4.0 International License (CC BY 4.0). Ensure compliance with the license when providing the downloadable version and be explicit about any usage restrictions.
+By choosing this method, you agree to share your video under the Creative Commons Attribution-ShareAlike 4.0 International License ([CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/legalcode)). Ensure compliance with the license when providing the downloadable version and be explicit about any usage restrictions.
 
 ### Actual run footage
 
