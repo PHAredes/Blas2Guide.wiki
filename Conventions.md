@@ -6,7 +6,7 @@
 
 - If a file inside a folder would have the same name as the folder, use "index.md" instead
 - To link a index.md file, use "file_path/" (omitting the index.md file name).
-- - Example: To link "technique/index.md", use "technique/"
+  - Example: To link "technique/index.md", use "technique/"
 
 ### file_name.md
 
@@ -17,7 +17,7 @@
 
 - Please keep the PR's small and focused on one thing
 - Please follow the format of creating branches
-- - content/[content name]: This branch should contain changes/updates for a specific content
-- - - Example: content/mirabras
-- - bugfix/[bug name]: This branch should contain only bug fixes for a specific bug
-- - - Example bugfix/bug-1
+  - content/[content name]: This branch should contain changes/updates for a specific content
+    - Example: content/mirabras
+  - bugfix/[bug name]: This branch should contain only bug fixes for a specific bug
+    - Example bugfix/bug-1
