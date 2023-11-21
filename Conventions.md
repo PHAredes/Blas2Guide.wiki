@@ -1,7 +1,8 @@
 ## Names
 
-- Use **snake_case** for files and folder names
+#### snake_case
 
+- Use **snake_case** for files and folder names (except abbreviations - yeah, you can call it WoS)
 #### index.md
 
 - If a file inside a folder would have the same name as the folder, use "index.md" instead
