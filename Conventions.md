@@ -2,13 +2,13 @@
 
 - Use **snake_case** for files and folder names
 
-### index.md
+#### index.md
 
 - If a file inside a folder would have the same name as the folder, use "index.md" instead
 - To link a index.md file, use "file_path/" (omitting the index.md file name).
   - Example: To link "technique/index.md", use "technique/"
 
-### file_name.md
+#### file_name.md
 
 - For adding links with markdown extension, use "path_to_file/file_name" and omit the extension.
   - Example To link "docs/templates/scene_template.md", use "docs/templates/scene_template"
