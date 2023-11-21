@@ -11,7 +11,7 @@
 ### file_name.md
 
 - For adding links with markdown extension, use "path_to_file/file_name" and omit the extension.
-- - Example To link "docs/templates/scene_template.md", use "docs/templates/scene_template"
+  - Example To link "docs/templates/scene_template.md", use "docs/templates/scene_template"
 
 ## Pull Request
 
