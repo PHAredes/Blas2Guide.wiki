@@ -1,3 +1,3 @@
-**Notice: Updated License Terms**
+**Notice: Updated Name Conventions**
 
-We've made changes to the license terms. Kindly take a moment to review them!
+We've made changes to name conventions. Kindly take a moment to review them!
