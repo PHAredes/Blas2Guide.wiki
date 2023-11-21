@@ -17,6 +17,8 @@
 
 ## Pull Request
 
+### Small and focused on one thing
+
 - Please keep the PR's small and focused on one thing
 - Please follow the format of creating branches
   - feature/[feature name]: This branch should contain changes for a specific feature
