@@ -2,7 +2,7 @@
 
 - Use **snake_case** for files and folder names
 
-### Index.md
+### index.md
 
 - If a file inside a folder would have the same name as the folder, use "index.md" instead
 - To link a index.md file, use "file_path/" (omitting the index.md file name).
