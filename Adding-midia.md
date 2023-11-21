@@ -7,11 +7,6 @@
 
 Please only embed videos hosted on platforms accepted by [Speedrun.com](https://www.speedrun.com/). The most common platforms are [Youtube](https://www.youtube.com/), [Bilibili](https://www.bilibili.com/), and [Twitch.tv](https://www.twitch.tv/). Use the embed option provided by the platform.
 
-### Which videos can I embed?
-
-- You can embed videos that show a technique or skip being performed.
-- Make sure to adjust the player settings for the time the trick starts.
-
 ### Setup
 
 Two setups are valid:
@@ -31,3 +26,8 @@ By choosing this method, you agree to share your video under the Creative Common
 #### Actual run footage
 
 - If a trick is performed during a run listed on Speedrun.com, you can use it. Make sure to adjust the player settings for the time the trick starts.
+
+### Which videos can I embed?
+
+- You can embed videos that show a technique or skip being performed.
+- Make sure to adjust the player settings for the time the trick starts.
