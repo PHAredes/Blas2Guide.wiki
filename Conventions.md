@@ -17,7 +17,7 @@
 
 - Please keep the PR's small and focused on one thing
 - Please follow the format of creating branches
-  - content/[content name]: This branch should contain changes/updates for a specific content
-    - Example: content/mirabras
+  - feature/[feature name]: This branch should contain changes for a specific feature
+    - Example: feature/dark-mode
   - bugfix/[bug name]: This branch should contain only bug fixes for a specific bug
     - Example bugfix/bug-1
