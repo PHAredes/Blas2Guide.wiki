@@ -31,3 +31,26 @@ By choosing this method, you agree to share your video under the Creative Common
 
 - You can embed videos that show a technique or skip being performed.
 - Make sure to adjust the player settings for the time the trick starts.
+
+### Embedding multiple videos
+
+- To embed multiples videos for the same technique/skip, you can use the tabs [component](https://vitepress-plugins.sapphi.red/tabs/#syntax)
+
+**Note**: while using multiple components with the syntax **::: component_name**, you need to enclose it only once after you have added all components.
+
+Example:
+
+A tip inside a tab:
+
+- Input
+
+```markdown
+:::tabs
+== Video 1 name
+insert video link
+::: tip
+Insert any tip here
+== Video 2 name
+insert video link
+:::
+```
